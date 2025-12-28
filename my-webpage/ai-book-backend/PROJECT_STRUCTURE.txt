@@ -1,0 +1,31 @@
+# Directory structure for the Book RAG Chatbot project
+src/
+├── main.py                 # FastAPI application entry point
+├── config/
+│   ├── __init__.py
+│   └── settings.py         # Configuration and settings management
+├── models/
+│   ├── __init__.py
+│   ├── database.py         # Database models and connections
+│   └── schemas.py          # Pydantic schemas for data validation
+├── services/
+│   ├── __init__.py
+│   ├── ingestion.py        # Book ingestion and processing services
+│   ├── query.py            # Query processing services
+│   ├── embedding.py        # Embedding generation and management
+│   └── auth.py             # Authentication services
+├── utils/
+│   ├── __init__.py
+│   ├── file_parser.py      # File parsing utilities
+│   ├── language_detector.py # Language detection utilities
+│   └── validators.py       # Validation utilities
+├── api/
+│   ├── __init__.py
+│   └── routes/
+│       ├── __init__.py
+│       ├── ingestion.py    # Ingestion endpoints
+│       ├── query.py        # Query endpoints
+│       └── books.py        # Book management endpoints
+└── middleware/
+    ├── __init__.py
+    └── rate_limiter.py     # Rate limiting middleware

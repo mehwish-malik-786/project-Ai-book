@@ -1,0 +1,169 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #3498db; /* AI Blue */
+  --ifm-color-primary-dark: #2980b9;
+  --ifm-color-primary-darker: #2573a7;
+  --ifm-color-primary-darkest: #1d5d87;
+  --ifm-color-primary-light: #4aa3df;
+  --ifm-color-primary-lighter: #5daee4;
+  --ifm-color-primary-lightest: #7fbee9;
+  --ifm-color-secondary: #9b59b6; /* AI Purple */
+  --ifm-color-secondary-dark: #8e44ad;
+  --ifm-color-secondary-darker: #7d3c98;
+  --ifm-color-secondary-darkest: #6c3483;
+  --ifm-color-secondary-light: #a569bd;
+  --ifm-color-secondary-lighter: #af7ac5;
+  --ifm-color-secondary-lightest: #d2b4de;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #5dade2; /* Lighter AI Blue for dark mode */
+  --ifm-color-primary-dark: #3498db;
+  --ifm-color-primary-darker: #2980b9;
+  --ifm-color-primary-darkest: #2573a7;
+  --ifm-color-primary-light: #79c9eb;
+  --ifm-color-primary-lighter: #8fd4f0;
+  --ifm-color-primary-lightest: #a5dff5;
+  --ifm-color-secondary: #bb8fce; /* Lighter AI Purple for dark mode */
+  --ifm-color-secondary-dark: #a569bd;
+  --ifm-color-secondary-darker: #9b59b6;
+  --ifm-color-secondary-darkest: #8e44ad;
+  --ifm-color-secondary-light: #c8a2d6;
+  --ifm-color-secondary-lighter: #d5b9e0;
+  --ifm-color-secondary-lightest: #e2d0ea;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Custom styles for AI Naive Book */
+.hero--primary {
+  background: linear-gradient(135deg, #3498db, #9b59b6);
+  color: white;
+}
+
+.hero__title {
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.button--secondary {
+  background-color: var(--ifm-color-secondary);
+  border-color: var(--ifm-color-secondary);
+}
+
+.button--secondary:hover {
+  background-color: var(--ifm-color-secondary-darker);
+  border-color: var(--ifm-color-secondary-darker);
+}
+
+.navbar {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar__title {
+  font-weight: bold;
+}
+
+.footer--dark {
+  background-color: #2c3e50;
+}
+
+.features {
+  padding: 4rem 0;
+  background-color: #f8f9fa;
+}
+
+[data-theme='dark'] .features {
+  background-color: #1a202c;
+}
+
+.featureSvg {
+  height: 200px;
+  width: 200px;
+}
+
+/* Custom styles for documentation pages */
+.admonition {
+  border-left: 4px solid var(--ifm-color-primary);
+}
+
+.admonition--note {
+  border-left-color: var(--ifm-color-primary);
+}
+
+.admonition--tip {
+  border-left-color: var(--ifm-color-success);
+}
+
+.admonition--caution {
+  border-left-color: var(--ifm-color-warning);
+}
+
+.admonition--danger {
+  border-left-color: var(--ifm-color-danger);
+}
+
+/* Styling for AI-related content */
+.ai-highlight {
+  background-color: rgba(52, 152, 219, 0.1);
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-weight: 500;
+}
+
+.ai-badge {
+  display: inline-block;
+  background-color: var(--ifm-color-primary);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: bold;
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+/* Styling for code blocks */
+.code-block {
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+/* Styling for tables */
+.table {
+  width: 100%;
+  margin: 1rem 0;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--ifm-table-border-color);
+}
+
+.table th {
+  background-color: rgba(52, 152, 219, 0.1);
+  font-weight: 600;
+}
+
+/* Responsive design */
+@media (max-width: 996px) {
+  .heroBanner {
+    padding: 2rem 1rem;
+  }
+
+  .features {
+    padding: 2rem 0;
+  }
+}
